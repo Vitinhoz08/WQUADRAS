@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>W QUADRAS | Encontre sua quadra</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <script src="https://cdn.jsdelivr.net/npm/@emailjs/browser@4/dist/email.min.js"></script>
+</head>
+<body>
+  <header class="topbar">
+    <a class="logo" href="#"><span class="logo-mark">W</span> QUADRAS</a>
+    <nav>
+      <a href="#quadras">Quadras</a>
+      <a href="#sobre">Sobre</a>
+      <button class="btn btn-outline theme-toggle" id="themeBtn" aria-label="Alternar tema">Tema escuro</button>
+      <button class="btn btn-outline" id="accountBtn">Entrar</button>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="hero-content">
+        <span class="eyebrow">SEU JOGO COMEÇA AQUI</span>
+        <h1>Encontre a quadra<br><span>perfeita para jogar.</span></h1>
+        <p>Pesquise espaços esportivos, escolha seu horário e marque aquela partida com os amigos.</p>
+        <a class="btn btn-primary" href="#quadras">Encontrar quadras <span>→</span></a>
+      </div>
+
+    </section>
+
+    <section class="search-section" id="quadras">
+      <div class="section-heading">
+        <div><span class="eyebrow">ESCOLHA SEU ESPAÇO</span><h2>Quadras disponíveis</h2></div>
+        
+      </div>
+      <div class="filters">
+        <label class="searchbox">⌕ <input id="searchInput" type="search" placeholder="Buscar por nome ou bairro..."></label>
+        <select id="typeFilter" aria-label="Tipo de quadra">
+          <option value="">Todos os tipos</option><option value="Futsal">Futsal</option><option value="Society">Society</option>
+        </select>
+        <select id="priceFilter" aria-label="Preço máximo">
+          <option value="">Qualquer preço</option><option value="80">Até R$ 80</option><option value="100">Até R$ 100</option><option value="120">Até R$ 120</option>
+        </select>
+      </div>
+      <div class="court-grid" id="courtGrid"></div>
+    </section>
+
+    <section class="feature-strip" id="sobre">
+      <div><span class="feature-number">01</span><strong>Encontre</strong><small>Veja opções de quadras</small></div>
+      <div><span class="feature-number">02</span><strong>Agende</strong><small>Escolha data e horário</small></div>
+      <div><span class="feature-number">03</span><strong>Avalie</strong><small>Compartilhe sua experiência</small></div>
+    </section>
+
+    <section class="account-area" id="myBookings">
+      <div class="section-heading"><div><span class="eyebrow">SUA ÁREA</span><h2>Minhas reservas</h2></div></div>
+      <div id="bookingList" class="booking-list"><p class="empty">Entre na sua conta para visualizar suas reservas.</p></div>
+    </section>
+  </main>
+
+  <footer><a class="logo" href="#"><span class="logo-mark">W</span> QUADRAS</a><p>Projeto demonstrativo desenvolvido para fins acadêmicos.</p></footer>
+
+  <div class="modal-backdrop" id="modalBackdrop">
+    <section class="modal" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+      <button class="close" id="closeModal" aria-label="Fechar">×</button>
+      <div id="modalContent"></div>
+    </section>
+  </div>
+  <div class="toast" id="toast" role="status"></div>
+  <script src="script.js"></script>
+</body>
+</html>
