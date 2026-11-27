@@ -1,11 +1,11 @@
 const COURTS = [
- {id:1,name:"Catarinense Futsal",type:"Futsal",district:"Guaraituba",city:"Colombo",price:100,description:"Quadra coberta para jogar com os amigos.",image:"https://images.unsplash.com/photo-1579952363873-27f3bade9f55?auto=format&fit=crop&w=900&q=85"},
- {id:2,name:"Cerejeira Sports",type:"Society",district:"São Gabriel",city:"Colombo",price:120,description:"Campo society para partidas e torneios.",image:"https://images.unsplash.com/photo-1529900748604-07564a03e7a6?auto=format&fit=crop&w=900&q=85"},
- {id:3,name:"Craques da Bola",type:"Futsal e Society",district:"Santa Cândida",city:"Colombo",price:80,description:"Uma opção simples para sua próxima partida.",image:"https://images.unsplash.com/photo-1551958219-acbc608c6377?auto=format&fit=crop&w=900&q=85"},
+ {id:1,name:"Catarinense Futsal",type:"Futsal",district:"Guaraituba",city:"Colombo",price:100,description:"Quadra coberta para jogar com os amigos.",image:"https://www.sociedaderecreativaindaial.com.br/wp-content/uploads/2024/06/futebol.png"},
+ {id:2,name:"Cerejeira Sports",type:"Society",district:"São Gabriel",city:"Colombo",price:120,description:"Campo society para partidas e torneios.",image:"https://lh3.googleusercontent.com/gps-cs-s/ANWiy9Q5arHvsq25sC_cAo7sI1NdiO-ZYQr3GrmCeqZKE4UNk7qg_OpcK28x8phg3EK5eFXEbyH6vQwdFo4JaG8lon97sx6XYJryret7LxqXwbcYihIFndqKzwr58swN8u-zn7cWuqkphQ=s680-w680-h510-rw"},
+ {id:3,name:"Craques da Bola",type:"Futsal e Society",district:"Santa Cândida",city:"Colombo",price:80,description:"Uma opção simples para sua próxima partida.",image:"https://lh3.googleusercontent.com/gps-cs-s/ANWiy9QAZZYvQSdz5QJt-mkQw6ILvKNPjg0ZIGLcGOABhiV2xCtJkKoFY2zW5OfH2x8DJAv_ZrMU116_xYcPVZNdvg-qzhOncizKYoYRw1TQ63N28mlj7c4HZ7fX9EzYRJd6ABwhD1uO=s680-w680-h510-rw"},
  {id:4,name:"Selk Soccer",type:"Society",district:"Santa Terezinha",city:"Colombo",price:110,description:"Espaço society para partidas durante a semana.",image:"https://lh3.googleusercontent.com/gps-cs-s/ANWiy9RMvZSn8BbHH5UkC5882aS1AoXYRvaJ0IAPJjOMbRFDwRJWrogZ5jucsfRqqfwpHRbVFVZc9Kn85f_dJU-5-sF3VSYscGhrbFwCoL2TKLV4HAF2Vd2YYVlBqgdKfStcJ-tO8Lc=s1360-w1360-h1020-rw"},
- {id:5,name:"Verax Quadras",type:"Futsal e Society",district:"Guaraituba",city:"Colombo",price:90,description:"Quadra de futsal para reunir a turma.",image:"https://images.unsplash.com/photo-1521412644187-c49fa049e84d?auto=format&fit=crop&w=900&q=85"},
- {id:6,name:"Rei da Bola",type:"Society",district:"Embu",city:"Colombo",price:100,description:"Campo society de exemplo para testar reservas.",image:"https://lh3.googleusercontent.com/grass-cs/AABkmLcQPa8OqvyN3tw5tFt2Z6VAY-paNRhkDAosJL3yfLptZX4_DSXU4KIX6vnVEaSRTduyLIJI_kXeXx1NPqmVBE1O1V7vWIjhE0NRhMwBjIUsYRgfnBXir95ctVM26KjRpb-BG-_Zpg=s294-w294-h220-n-k-no"},
- {id:7,name:"Arena Top Soccer",type:"Society",district:"Boa Vista",city:"Curitiba",price:75,description:"Campo society de exemplo para testar reservas.",image:"https://lh3.googleusercontent.com/gps-cs-s/ANWiy9Qk4YXKO2HPNl-0OlBjgMKbhP5iZ_rbML4srVIFbuuMkUa5a6JKM4LjWuATAQaqT87HHsu61nMiKNS2bC6O68LvjjmKzjqS5HL1a3d-D_T_Wh00CRkv5WS2Mi_znKMJwhf4pIJyf7iOcEM=s1360-w1360-h1020-rw"}
+ {id:5,name:"Verax Quadras",type:"Futsal e Society",district:"Guaraituba",city:"Colombo",price:90,description:"Quadra de futsal e society para reunir a turma.",image:"https://lh3.googleusercontent.com/gps-cs-s/ANWiy9SuS50LAJ2HO_m86R2tjDcpcxNKPvfOa_JuVoVPRiMhdb8u8q5JZ_SCa8L_DKweMaUQe6hI6oKmmZ0IfXYrnZbDgenGw__3NZ_PJiZQRbsdbUbyL8gcmDkVUo51xXzqHb_YSdpeDPm-zag=w243-h244-n-k-no-nu"},
+ {id:6,name:"Rei da Bola",type:"Society",district:"Embu",city:"Colombo",price:100,description:"Campo society de exemplo.",image:"https://lh3.googleusercontent.com/grass-cs/AABkmLcQPa8OqvyN3tw5tFt2Z6VAY-paNRhkDAosJL3yfLptZX4_DSXU4KIX6vnVEaSRTduyLIJI_kXeXx1NPqmVBE1O1V7vWIjhE0NRhMwBjIUsYRgfnBXir95ctVM26KjRpb-BG-_Zpg=s294-w294-h220-n-k-no"},
+ {id:7,name:"Arena Top Soccer",type:"Society",district:"Boa Vista",city:"Curitiba",price:75,description:"Campo society de exemplo.",image:"https://lh3.googleusercontent.com/gps-cs-s/ANWiy9Qk4YXKO2HPNl-0OlBjgMKbhP5iZ_rbML4srVIFbuuMkUa5a6JKM4LjWuATAQaqT87HHsu61nMiKNS2bC6O68LvjjmKzjqS5HL1a3d-D_T_Wh00CRkv5WS2Mi_znKMJwhf4pIJyf7iOcEM=s1360-w1360-h1020-rw"}
 ];
 const $=s=>document.querySelector(s);
 const read=(key,fallback=[])=>{try{return JSON.parse(localStorage.getItem(key))??fallback}catch{return fallback}};
@@ -109,16 +109,6 @@ function confirmCancel(id){
 function formatDate(date){return date.split("-").reverse().join("/")}
 function escapeHtml(s){return String(s).replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]))}
 function escapeAttr(s){return escapeHtml(s)}
-
-// EmailJS opcional: configure as três credenciais abaixo para ativar o envio por e-mail.
-const EMAILJS_PUBLIC_KEY="SUA_PUBLIC_KEY",EMAILJS_SERVICE_ID="SEU_SERVICE_ID",EMAILJS_TEMPLATE_ID="SEU_TEMPLATE_ID";
-function sendConfirmationEmail(b){
- if(!window.emailjs||EMAILJS_PUBLIC_KEY==="SUA_PUBLIC_KEY"){toast("Reserva salva. Configure o EmailJS para enviar o e-mail.");return;}
- emailjs.init({publicKey:EMAILJS_PUBLIC_KEY});
- emailjs.send(EMAILJS_SERVICE_ID,EMAILJS_TEMPLATE_ID,{to_email:b.email,to_name:b.name,court_name:b.courtName,booking_date:formatDate(b.date),booking_time:b.time,booking_price:`R$ ${b.price}`})
- .then(()=>toast("Confirmação também enviada por e-mail."))
- .catch(err=>{console.error("Erro no envio de e-mail:",err);toast("Reserva salva, mas não foi possível enviar o e-mail.");});
-}
 
 function applyTheme(theme){document.body.classList.toggle("dark",theme==="dark");$("#themeBtn").textContent=theme==="dark"?"Tema claro":"Tema escuro";save("wq_theme",theme)}
 $("#themeBtn").addEventListener("click",()=>applyTheme(document.body.classList.contains("dark")?"light":"dark"));
